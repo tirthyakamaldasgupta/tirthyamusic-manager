@@ -1,0 +1,18 @@
+{song_name} - Cover | {singer} | {movie} {year}
+
+[emotional_hook]
+
+{song_name} - Cover by Tirthya Kamal Dasgupta
+
+From {movie} ({year})
+
+Original Credits
+
+Singer: {singer}
+Composer: {composer}
+Lyrics: {lyricist}
+Label: {label}
+
+All credits to the original artists and {label}. This is a cover for appreciation only.
+
+If this connected with you, feel free to subscribe 🎶
